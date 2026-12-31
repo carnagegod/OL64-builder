@@ -26,7 +26,8 @@ Compare the SHA-256 of `OpenLara64Builder.zip` with [SHA256SUMS.txt](SHA256SUMS.
 - Optional: a disc image of the PlayStation version, for cleaner films, the loading pictures and additional short
   pieces of music.
 - Optional: your own versions of the films, for example in HD. They are scaled down for the N64.
-- A Nintendo 64 with an Expansion Pak and a flash cartridge for 64 MB ROMs, or an emulator such as ares.
+- A Nintendo 64 with an Expansion Pak and a flash cartridge for 64 MB ROMs, or the emulator
+  [ares](https://ares-emu.net). Other emulators are not supported; many of them cannot run this ROM.
 
 The Builder needs no internet connection, no administrator rights and no other programs.
 
@@ -37,7 +38,7 @@ The Builder needs no internet connection, no administrator rights and no other p
 3. Choose your PC version of the game.
 4. If you like, add the PlayStation version or your own films.
 5. Choose where to save the ROM and press **Create ROM**. This takes a few minutes.
-6. Copy the ROM to your flash cartridge or open it in an emulator.
+6. Copy the ROM to your flash cartridge or open it in ares.
 
 The title picture is made from that of your game: "Tomb Raider" is replaced by "OpenLara 64". Untick this in the
 Builder to keep the original picture.
